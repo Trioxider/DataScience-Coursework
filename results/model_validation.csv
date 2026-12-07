@@ -1,0 +1,5 @@
+﻿model,cv_macro_f1,cv_sd,parameters
+rbf_svm,0.92925676,0.02107013,"{""model__C"": 30, ""model__gamma"": 0.001}"
+logistic_regression,0.92641306,0.035394485,"{""model__C"": 1}"
+random_forest,0.90594769,0.038534641,"{""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 3}"
+majority_baseline,0.053512393,0.0013574592,{}

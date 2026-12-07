@@ -1,0 +1,4 @@
+{
+  "name": "rbf_svm",
+  "selection_metric": "mean grouped CV macro-F1"
+}
